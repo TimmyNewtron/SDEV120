@@ -1,0 +1,27 @@
+Module 8 – Exercise 1 -Merge Pseudocode
+
+start
+       open Geralds Businesses input file
+       open Geraldines Businesses input file
+       open Merged Customers output file
+
+       read first record from Geralds file
+       read first record from Geraldines file
+
+       while either file has a record
+              if Geraldines file is finished OR
+                 (Geralds file has a record AND
+                   Geralds customer ID <= Geraldines customer ID) then
+
+                   write Geralds record to output file
+                   read next record from Geralds file
+            else
+                   write Geraldines record to output file
+                   read next record from Geraldines file
+           endif
+    endwhile
+
+    close Geralds input file
+    close Geraldines input file
+    close Merged Customers output file
+stop
